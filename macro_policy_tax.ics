@@ -180,6 +180,22 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:B2. [INDEX REBALANCE] NSE Annual Index Rejig (Closing Auction w.e.
+ f. Mar 31)
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+UID:macro-tax-B2.[INDEXREBA-2027-03-30
+DESCRIPTION:NSE Indices financial year-end benchmark rebalancing.\n\n• O
+ fficial Portal:\n  https://www.nseindia.com/market-data/index-changes
+URL:https://www.nseindia.com/market-data/index-changes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Alert: B2. [INDEX REBALANCE] NSE Annual Index Rejig (Cl
+ osing Auction w.e.f. Mar 31)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:B2. [SEBI / TAX] Revised F&O STT & Contract Sizing Rules Active
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
